@@ -1,0 +1,6 @@
+{
+  "name": "Edil Raffle",
+  "description": "Telegram Mini App and bot for ticket raffles paid by direct Ethiopian bank or mobile-money transfer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
